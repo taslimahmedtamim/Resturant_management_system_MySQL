@@ -1,3 +1,3 @@
 # Resturant_management_system_MySQL
-This is a simple Database Project. Only MySQL is used here.
+This is a simple Database Project. This project is based on MySQL. <br>
 Author : Taslim Ahmed Tamim
